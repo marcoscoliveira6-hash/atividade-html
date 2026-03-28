@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Semântico HTML5</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>header</h1>
+    </header>
+
+    <div class="container-principal">
+        <nav>
+            <p>nav</p>
+        </nav>
+
+        <main>
+            <article>
+                <h2>Se Não Sabe Agr Sabe, Vol. 1</h2>
+                <img src="https://i.ytimg.com/vi/oHgA-erF9Lo/hq720.jpg?sqp=-oaymwExCK4FEIIDSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYESBiKHIwDw==&rs=AOn4CLDqLKvXuZMVnIntvO53e_IBefZH5g">
+                <p>O álbum "Se Não Sabe Agora Sabe, Vol. 1" de SonoTWS foi lançado em 27 de março de 2026, consolidando-se como um marco no rap underground brasileiro, com forte presença do boom bap.</p>
+            </article>
+
+            <article>
+                <p>Produzido por SonoTWS (conhecido pelo duo Febre90's), o projeto celebra a cena independente e o boom bap. O título faz referência à frase "if you don't know, now you know" de The Notorious B.I.G..</p>
+                <p>O álbum reúne vários nomes do underground, incluindo Kong Cutz, Thestrow, Alra Alves, Ca$hline, Bonsai, Caio Ocean, evelinepjl, qualqpa, nabru, Baby Moi, AK´HIM, VECTOR COLETIVO DELTA, yung vegan, $CARPA, entre outros.</p>
+                <p> A identidade visual foi desenhada por Ferran M Font, mantendo a estética do Febre90's.</p>
+            </article>
+        </main>
+    </div>
+
+    <footer>
+        <p>© 2026 SonoTWS.</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStHN6mthuR0yUqmp_i6L6HJItF6yb_4Zb6lQ&s" class="capa">
+        <p>Se não sabe, agora sabe.</p>
+    </footer>
+    <h1>Formulário</h1>
+    <form action="#" method="post">
+
+        <div id="container-formulario">
+    <h1>Formulário</h1>
+    <form id="meuFormulario" action="https://formsubmit.co/seu-email@exemplo.com" method="POST"> 
+        <fieldset>
+            <legend>Login</legend>
+            <label for="E-mail">E-mail</label>
+            <input type="text" id="E-mail" name="E-mail"><br><br>
+            
+            <label for="nome-de-usuario">nome de usuario:</label>
+            <input type="text" id="nome-de-usuario" name="nome-de-usuario">
+        </fieldset>
+
+        <br>
+        
+        <fieldset>
+            <legend>Sua opinião:</legend>
+            <label for="avaliação">avaliação:</label>
+            <select name="avaliação" id="avaliação">
+                <option value="Muito-bom">Muito bom</option>
+                <option value="Bom">Bom</option>
+            </select>
+
+            <br><br>
+            <label for="opnião">Algo a declarar?:</label><br>
+            <textarea id="opnião" name="opnião" rows="5" cols="40"></textarea>
+        </fieldset>
+
+        <br>
+        <button type="submit">Enviar</button>
+        
+    </form>
+</div>
+
+
+</body>
+</html>
